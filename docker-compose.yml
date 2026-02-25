@@ -28,7 +28,6 @@ services:
 
   wpcli:
     image: wordpress:cli-php8.1
-    user: x:1000:1000
     depends_on:
       - wordpress
     volumes:
